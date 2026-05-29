@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[ PORTFOLIO ] // 3D & Game Dev</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&family=Barlow:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <span class="nav-logo">// ZENNY_GD.EXE</span>
+    <ul class="nav-links">
+      <li><a href="#hero">[ HOME ]</a></li>
+      <li><a href="#about">[ ABOUT ]</a></li>
+      <li><a href="#portfolio">[ WORKS ]</a></li>
+      <li><a href="#certificates">[ CERTS ]</a></li>
+    </ul>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav-drawer" id="navDrawer">
+    <a href="#hero"         onclick="closeDrawer()">[ HOME ]</a>
+    <a href="#about"        onclick="closeDrawer()">[ ABOUT ]</a>
+    <a href="#portfolio"    onclick="closeDrawer()">[ WORKS ]</a>
+    <a href="#certificates" onclick="closeDrawer()">[ CERTS ]</a>
+  </div>
+
+  <section id="hero" class="hero">
+
+    <div class="hero-scanlines" aria-hidden="true"></div>
+
+    <div class="corner corner--tl" aria-hidden="true"></div>
+    <div class="corner corner--tr" aria-hidden="true"></div>
+    <div class="corner corner--bl" aria-hidden="true"></div>
+    <div class="corner corner--br" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <p class="hero-status">▶ SYSTEM ONLINE // UNIT IDENTIFIED</p>
+      <h1 class="hero-title" data-glitch="Muhammad Rafsza Kusuma W. // 3D &amp; Game Dev">
+        Muhammad Rafsza Kusuma W. // 3D &amp; Game Dev
+      </h1>
+
+      <p class="hero-subtitle">
+        Imagining worlds. Rendering realities. Shipping games.
+      </p>
+
+      <!-- CTA buttons row -->
+      <div class="hero-cta-row">
+        <a href="#portfolio" class="btn-enter">[ ENTER PORTFOLIO ]</a>
+        <a href="CV/CV Muhammad Rafsza Kusuma W.pdf" download class="btn-cv" aria-label="Download CV">
+          <span class="btn-cv-icon">↓</span> [ DOWNLOAD CV ]
+        </a>
+      </div>
+
+      <!-- Decorative stat bar -->
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-label">SPEC</span><span class="stat-val">3D ARTIST</span></div>
+        <div class="stat-divider">|</div>
+        <div class="stat"><span class="stat-label">CLASS</span><span class="stat-val">GAME DEV</span></div>
+        <div class="stat-divider">|</div>
+        <div class="stat"><span class="stat-label">STATUS</span><span class="stat-val yellow">AVAILABLE</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="about" class="section about">
+
+    <div class="section-header">
+      <span class="section-tag">// MODULE_01</span>
+      <h2 class="section-title">ABOUT ME</h2>
+    </div>
+
+    <div class="about-grid">
+
+      <!-- ── LEFT: Bio text ─────────────────────────────────── -->
+      <div class="about-text">
+
+        <!-- Inline stat chips -->
+        <div class="about-chips">
+          <span class="chip">⬡ 3D ARTIST</span>
+          <span class="chip">⬡ GAME DEVELOPER</span>
+          <span class="chip chip--yellow">▶ AVAILABLE</span>
+        </div>
+
+        <p class="about-bio">
+          Hi, I'm <strong>Muhammad Rafsza Kusuma W.</strong> — a 3D Artist and Game Developer
+          focused on creating game assets, environments, and immersive interactive experiences.
+          I have a strong passion for digital visuals, particularly in 3D modeling, environment design,
+          and implementing assets into games using various tools and engines such as Unity.
+        </p>
+
+        <p class="about-bio">
+          With skills in <strong>Blender</strong>, <strong>Aseprite</strong>,
+          <strong>Unity</strong>, and <strong>Roblox Studio</strong>, I combine
+          art and technology to bring virtual worlds to life.
+        </p>
+
+        <!-- Skill list -->
+        <div class="about-skills">
+          <p class="skills-label">// SKILLS</p>
+          <ul class="skill-list">
+            <li>Blender</li>
+            <li>Unity</li>
+            <li>Aseprite</li>
+            <li>Canva</li>
+            <li>Roblox Studio</li>
+          </ul>
+        </div>
+
+        <!-- CV download -->
+        <a href="CV/CV Muhammad Rafsza Kusuma W.pdf" download class="btn-cv-about" aria-label="Download CV">
+          <span class="btn-cv-icon">↓</span> [ DOWNLOAD CV ]
+        </a>
+
+      </div><!-- /about-text -->
+
+      <!-- ── RIGHT: Profile photo ────────────────────────────── -->
+      <div class="about-photo-wrap">
+        <!-- Corner bracket decorations on the photo frame -->
+        <div class="photo-corner photo-corner--tl" aria-hidden="true"></div>
+        <div class="photo-corner photo-corner--tr" aria-hidden="true"></div>
+        <div class="photo-corner photo-corner--bl" aria-hidden="true"></div>
+        <div class="photo-corner photo-corner--br" aria-hidden="true"></div>
+
+        <!-- Replace "profile/photo.jpg" with your actual image path -->
+        <div class="about-photo">
+          <img src="photos/profile/fotodiri.jpg" alt="Profile photo of Rafsza" loading="lazy" />
+          <div class="about-photo-fallback" aria-hidden="true">
+            <span class="fallback-icon">◈</span>
+            <span class="fallback-label">FOTO.JPG</span>
+          </div>
+        </div>
+
+        <!-- Label below photo -->
+        <div class="about-photo-label">
+          <span class="photo-name">Muhammad Rafsza Kusuma W (Zenny)</span>
+          <span class="photo-role">// 3D Artist &amp; Game Dev</span>
+        </div>
+      </div><!-- /about-photo-wrap -->
+
+    </div><!-- /about-grid -->
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 2 — PORTFOLIO
+       Game-inventory CSS Grid of project cards
+  ============================================================ -->
+  <section id="portfolio" class="section portfolio">
+
+    <div class="section-header">
+      <span class="section-tag">// MODULE_02</span>
+      <h2 class="section-title">WORKS &amp; PROJECTS</h2>
+      <p class="section-desc">Select an item to inspect. Hover to preview.</p>
+    </div>
+
+    <!-- Filter tabs -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">ALL</button>
+      <button class="filter-btn" data-filter="3d">3D ART</button>
+      <button class="filter-btn" data-filter="game">GAME DEV</button>
+    </div>
+
+    <!-- Inventory grid -->
+    <div class="portfolio-grid" id="portfolioGrid">
+
+      <!-- ── CARD TEMPLATE ──────────────────────────────────────
+           To add a real Sketchfab embed, replace the .card-thumb
+           div with an <iframe> from Sketchfab's embed code.
+           data-category: "3d" | "game" | "concept"
+      ─────────────────────────────────────────────────────────── -->
+
+      <article class="card" data-category="3d"
+               role="button" tabindex="0"
+               data-title="Dining Room"
+               data-tag="3D ART"
+               data-tools="Blender"
+               data-img="photos/3d/diningroom.png"
+               data-desc="A low-poly hard-surface model created in Blender. Focused on clean mesh topology and efficient polygon count suitable for real-time use in game engines.">
+        <div class="card-thumb">
+          <img src="photos/3d/diningroom.png" alt="Dining Room Project" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-view-btn">[ VIEW ]</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">3D ART</span>
+          <h3 class="card-title">Dining Room</h3>
+          <p class="card-desc">Low-poly mesh model built in Blender.</p>
+        </div>
+        <div class="card-corner" aria-hidden="true"></div>
+      </article>
+
+      <article class="card" data-category="game"
+               role="button" tabindex="0"
+               data-title="Silent Manor"
+               data-tag="GAME DEV"
+               data-tools="Unity · Aseprite"
+               data-img="photos/game/silentmanorgame.png"
+               data-desc="A horror game project built in Unity featuring themes of megalophobia and nyctophobia. Designed to create an oppressive atmosphere through scale, darkness, and sound design.">
+        <div class="card-thumb">
+          <img src="photos/game/silentmanorgame.png" alt="Silent Manor" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-view-btn">[ VIEW ]</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">GAME DEV</span>
+          <h3 class="card-title">Silent Manor</h3>
+          <p class="card-desc">Horror game featuring megalophobia and nyctophobia themes.</p>
+        </div>
+        <div class="card-corner" aria-hidden="true"></div>
+      </article>
+
+      <article class="card" data-category="3d"
+               role="button" tabindex="0"
+               data-title="Simple Harbour"
+               data-tag="3D ART"
+               data-tools="Blender"
+               data-img="photos/3d/simpleharbor.png"
+               data-desc="A low-poly harbour scene built in Blender using the Ocean modifier to simulate realistic water. Focused on environment composition and stylized lighting.">
+        <div class="card-thumb">
+          <img src="photos/3d/simpleharbor.png" alt="Simple Harbour Project" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-view-btn">[ VIEW ]</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">3D ART</span>
+          <h3 class="card-title">Simple Harbour</h3>
+          <p class="card-desc">Low-poly harbour scene built in Blender with Ocean modifier.</p>
+        </div>
+        <div class="card-corner" aria-hidden="true"></div>
+      </article>
+
+      <article class="card" data-category="game"
+               role="button" tabindex="0"
+               data-title="Steel Reversal"
+               data-tag="GAME DEV"
+               data-tools="Unity · C# · Aseprite"
+               data-img="photos/game/steelreversalgame.png"
+               data-desc="A PC platformer game developed in Unity with a pixel art artstyle. Features momentum-based combat mechanics, hand-crafted level design, and frame-by-frame character animations created in Aseprite.">
+        <div class="card-thumb">
+          <img src="photos/game/steelreversalgame.png" alt="Steel Reversal" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-view-btn">[ VIEW ]</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">GAME DEV</span>
+          <h3 class="card-title">Steel Reversal</h3>
+          <p class="card-desc">PC platformer game in Unity with pixel art artstyle.</p>
+        </div>
+        <div class="card-corner" aria-hidden="true"></div>
+      </article>
+
+      <article class="card" data-category="3d"
+               role="button" tabindex="0"
+               data-title="3D Mug &amp; Hammer"
+               data-tag="3D ART"
+               data-tools="Blender"
+               data-img="photos/3d/simplemug&hammer.png"
+               data-desc="A study in lighting and shading using Blender. Modeled a mug and hammer to practice proper 3-point lighting setup, material properties, and render output.">
+        <div class="card-thumb">
+          <img src="photos/3d/simplemug&hammer.png" alt="3D Mug & Hammer" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-view-btn">[ VIEW ]</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <span class="card-tag">3D ART</span>
+          <h3 class="card-title">3D Mug &amp; Hammer</h3>
+          <p class="card-desc">Blender render study — lighting, materials, and composition.</p>
+        </div>
+        <div class="card-corner" aria-hidden="true"></div>
+      </article>
+
+    </div><!-- /portfolio-grid -->
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 3 — CERTIFICATES
+       Achievement-style cards; clicking opens a modal
+  ============================================================ -->
+  <section id="certificates" class="section certificates">
+
+    <div class="section-header">
+      <span class="section-tag">// MODULE_03</span>
+      <h2 class="section-title">CERTIFICATES</h2>
+      <p class="section-desc">Click any certificate to view its details.</p>
+    </div>
+
+    <div class="cert-grid">
+
+      <!-- ── CERT CARD TEMPLATE ─────────────────────────────────
+           data-* attributes feed the modal popup.
+           Replace values with your real certificate info.
+      ─────────────────────────────────────────────────────────── -->
+
+      <!-- ── CERT CARD ─────────────────────────────────────────
+           data-img: path/URL to your certificate image file.
+           Replace "certificates/cert-ue5.jpg" etc. with your
+           actual image paths. Supported: jpg, png, webp, pdf preview.
+      ──────────────────────────────────────────────────────────── -->
+
+      <div class="cert-card"
+           role="button" tabindex="0"
+           data-title="Seminar IGDX Career Guidance for Aspiring Game Developer "
+           data-issuer="IGDX Career / Asosiasi Game Indonesia"
+           data-date="Dec 18, 2024"
+           data-desc="Participated in the IGDX Career Guidance seminar organized by the Ministry of Communication and Information Technology in collaboration with SMK Wikrama Bogor."
+           data-badge="🏆"
+           data-img="photos/sertifikat/sertifikatIGDX.jpg">
+        <!-- Certificate cover thumbnail -->
+        <div class="cert-cover">
+          <img src="photos\sertifikat\sertifikatIGDX.jpg" alt="IGDX Career Guidance Certificate" loading="lazy" />
+          <div class="cert-cover-overlay">
+            <span>[ VIEW CERTIFICATE ]</span>
+          </div>
+        </div>
+        <div class="cert-body">
+          <span class="cert-tag">CERTIFIED</span>
+          <h3 class="cert-title">IGDX Career Guidance Seminar</h3>
+          <p class="cert-issuer">IGDX Career / Asosiasi Game Indonesia &nbsp;·&nbsp; Dec 2024</p>
+        </div>
+        <div class="cert-unlock">[ OPEN ]</div>
+      </div>
+
+      <div class="cert-card"
+           role="button" tabindex="0"
+           data-title="Google I/O Extended {Bogor}"
+           data-issuer="Google Developer Group"
+           data-date="Jul 2025"
+           data-desc="Attended the Google I/O Extended event at Universitas Pakuan, covering the latest updates in Google technologies, AI, and developer tools."
+           data-badge="🎖️"
+           data-img="photos\sertifikat\sertifikatgoogleio.jpg">
+        <div class="cert-cover">
+          <img src="photos\sertifikat\sertifikatgoogleio.jpg" alt="Google I/O Extended Bogor Certificate" loading="lazy" />
+          <div class="cert-cover-overlay">
+            <span>[ VIEW CERTIFICATE ]</span>
+          </div>
+        </div>
+        <div class="cert-body">
+          <span class="cert-tag">CERTIFIED</span>
+          <h3 class="cert-title">Google I/O Extended Bogor</h3>
+          <p class="cert-issuer">Google Developer Group &nbsp;·&nbsp; Jul 2025</p>
+        </div>
+        <div class="cert-unlock">[ OPEN ]</div>
+      </div>
+
+      <div class="cert-card"
+           role="button" tabindex="0"
+           data-title="Webinar Level Up Series Agate Academy"
+           data-issuer="Agate Academy"
+           data-date="Jul - Aug 2025 "
+           data-desc="Attended the Level Up Series webinar by Agate Academy, held at SMK Wikrama Bogor. Covered game development workflows, industry insights, and career paths in the game industry."
+           data-badge="🥇"
+           data-img="photos\sertifikat\sertifikatagate.jpg">
+        <div class="cert-cover">
+          <img src="photos\sertifikat\sertifikatagate.jpg" alt="Agate Academy Level Up Series Certificate" loading="lazy" />
+          <div class="cert-cover-overlay">
+            <span>[ VIEW CERTIFICATE ]</span>
+          </div>
+        </div>
+        <div class="cert-body">
+          <span class="cert-tag">CERTIFIED</span>
+          <h3 class="cert-title">Webinar Level Up Series — Agate Academy</h3>
+          <p class="cert-issuer">Agate Academy &nbsp;·&nbsp; Jul – Aug 2025</p>
+        </div>
+        <div class="cert-unlock">[ OPEN ]</div>
+      </div>
+
+      <div class="cert-card"
+           role="button" tabindex="0"
+           data-title="Pelatihan Pembuatan Game Upskilling Gingersun Games"
+           data-issuer="Gingersun Games"
+           data-date="Oct - May 2026"
+           data-desc="Completed the Game Development Upskilling Training program in collaboration with CV Gingersun Games. Covered the full game production pipeline from concept to deployment."
+           data-badge="⭐"
+           data-img="photos\sertifikat\sertifikatgingersun.png">
+        <div class="cert-cover">
+          <img src="photos/sertifikat/sertifikatgingersun.png" alt="Gingersun Games Upskilling Certificate" loading="lazy" />
+          <div class="cert-cover-overlay">
+            <span>[ VIEW CERTIFICATE ]</span>
+          </div>
+        </div>
+        <div class="cert-body">
+          <span class="cert-tag">CERTIFIED</span>
+          <h3 class="cert-title">Game Dev Upskilling — Gingersun Games</h3>
+          <p class="cert-issuer">Gingersun Games &nbsp;·&nbsp; Oct 2025 – May 2026</p>
+        </div>
+        <div class="cert-unlock">[ OPEN ]</div>
+      </div>
+
+    </div><!-- /cert-grid -->
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <span>// Rafsza W &copy; 2026 — All Rights Reserved</span>
+    <span class="footer-tag">ZENNY_GD 1.0.0 // PORTFOLIO.EXE</span>
+  </footer>
+
+
+  <!-- ============================================================
+       MODAL — Project Detail Popup
+       Populated dynamically by JS when a portfolio card is clicked
+  ============================================================ -->
+  <div class="modal-overlay" id="projModalOverlay" role="dialog" aria-modal="true" aria-labelledby="projModalTitle">
+    <div class="modal proj-modal">
+      <button class="modal-close" id="projModalClose" aria-label="Close modal">✕</button>
+
+      <!-- Full project image -->
+      <div class="modal-img-wrap">
+        <img id="projModalImg" src="" alt="Project image" />
+        <div class="modal-img-fallback" id="projModalFallback" style="display:none;">
+          <span class="fallback-icon">◈</span>
+          <span class="fallback-label">IMAGE NOT AVAILABLE</span>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="modal-body">
+        <div class="modal-topbar">
+          <span class="modal-tag" id="projModalTag"></span>
+        </div>
+        <h2 class="modal-title" id="projModalTitle"></h2>
+        <p class="modal-issuer" id="projModalTools"></p>
+        <p class="modal-desc"   id="projModalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       MODAL — Certificate Detail Popup
+       Populated dynamically by JS when a cert card is clicked
+  ============================================================ -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <!-- Close button -->
+      <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+
+      <!-- Certificate image preview in modal -->
+      <div class="modal-img-wrap">
+        <img id="modalImg" src="" alt="Certificate image" />
+        <div class="modal-img-fallback" id="modalImgFallback">
+          <div class="modal-badge" id="modalBadge"></div>
+          <span>Image not available</span>
+        </div>
+      </div>
+
+      <!-- Padded content area -->
+      <div class="modal-body">
+        <!-- Top accent bar -->
+        <div class="modal-topbar">
+          <span class="modal-tag">// ACHIEVEMENT UNLOCKED</span>
+        </div>
+
+        <!-- Content -->
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-issuer" id="modalIssuer"></p>
+        <p class="modal-date"   id="modalDate"></p>
+        <p class="modal-desc"   id="modalDesc"></p>
+
+        <!-- Decorative progress bar (cosmetic) -->
+        <div class="modal-progress">
+          <span class="modal-progress-label">COMPLETION</span>
+          <div class="modal-progress-bar"><div class="modal-progress-fill"></div></div>
+          <span class="modal-progress-pct">100%</span>
+        </div>
+      </div><!-- /modal-body -->
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script>
+    /* ── NAV TOGGLE (mobile hamburger) ─────────────────────── */
+    const navToggle = document.getElementById('navToggle');
+    const navDrawer = document.getElementById('navDrawer');
+
+    navToggle.addEventListener('click', () => {
+      navDrawer.classList.toggle('open');
+      navToggle.classList.toggle('active');
+    });
+
+    function closeDrawer() {
+      navDrawer.classList.remove('open');
+      navToggle.classList.remove('active');
+    }
+
+    /* ── PORTFOLIO FILTER ───────────────────────────────────── */
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards      = document.querySelectorAll('.card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Update active button
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.dataset.filter;
+
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.style.display = '';
+            // Small stagger animation re-trigger
+            card.classList.remove('fade-in');
+            void card.offsetWidth; // reflow
+            card.classList.add('fade-in');
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    /* ── PROJECT MODAL ──────────────────────────────────────── */
+    const projOverlay = document.getElementById('projModalOverlay');
+    const projClose   = document.getElementById('projModalClose');
+
+    function openProjModal(card) {
+      const imgEl      = document.getElementById('projModalImg');
+      const fallbackEl = document.getElementById('projModalFallback');
+      const imgSrc     = card.dataset.img || '';
+
+      if (imgSrc) {
+        imgEl.src = imgSrc;
+        imgEl.style.display = 'block';
+        fallbackEl.style.display = 'none';
+        imgEl.onerror = () => {
+          imgEl.style.display = 'none';
+          fallbackEl.style.display = 'flex';
+        };
+      } else {
+        imgEl.style.display = 'none';
+        fallbackEl.style.display = 'flex';
+      }
+
+      document.getElementById('projModalTag').textContent   = '// ' + (card.dataset.tag || '');
+      document.getElementById('projModalTitle').textContent = card.dataset.title || '';
+      document.getElementById('projModalTools').textContent = '// TOOLS: ' + (card.dataset.tools || '');
+      document.getElementById('projModalDesc').textContent  = card.dataset.desc || '';
+
+      projOverlay.classList.add('visible');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeProjModal() {
+      projOverlay.classList.remove('visible');
+      document.body.style.overflow = '';
+    }
+
+    // Attach to every portfolio card
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('click', () => openProjModal(card));
+      card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openProjModal(card);
+        }
+      });
+    });
+
+    projClose.addEventListener('click', closeProjModal);
+    projOverlay.addEventListener('click', e => {
+      if (e.target === projOverlay) closeProjModal();
+    });
+
+    /* ── CERTIFICATE MODAL ──────────────────────────────────── */
+    const overlay    = document.getElementById('modalOverlay');
+    const modalClose = document.getElementById('modalClose');
+
+    // Open modal and populate with card data
+    function openModal(card) {
+      const imgEl      = document.getElementById('modalImg');
+      const fallbackEl = document.getElementById('modalImgFallback');
+      const imgSrc     = card.dataset.img || '';
+
+      // Populate image — show fallback badge if no image or load error
+      if (imgSrc) {
+        imgEl.src = imgSrc;
+        imgEl.style.display = 'block';
+        fallbackEl.style.display = 'none';
+        // If image fails to load, swap to fallback
+        imgEl.onerror = () => {
+          imgEl.style.display = 'none';
+          fallbackEl.style.display = 'flex';
+          document.getElementById('modalBadge').textContent = card.dataset.badge;
+        };
+      } else {
+        imgEl.style.display = 'none';
+        fallbackEl.style.display = 'flex';
+        document.getElementById('modalBadge').textContent = card.dataset.badge;
+      }
+
+      document.getElementById('modalTitle').textContent  = card.dataset.title;
+      document.getElementById('modalIssuer').textContent = '// ISSUER: '  + card.dataset.issuer;
+      document.getElementById('modalDate').textContent   = '// DATE: '    + card.dataset.date;
+      document.getElementById('modalDesc').textContent   = card.dataset.desc;
+
+      overlay.classList.add('visible');
+      document.body.style.overflow = 'hidden'; // prevent background scroll
+    }
+
+    // Close modal
+    function closeModal() {
+      overlay.classList.remove('visible');
+      document.body.style.overflow = '';
+    }
+
+    // Attach click + keyboard events to every cert card
+    document.querySelectorAll('.cert-card').forEach(card => {
+      card.addEventListener('click', () => openModal(card));
+      card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openModal(card);
+        }
+      });
+    });
+
+    // Close on button or overlay background click
+    modalClose.addEventListener('click', closeModal);
+    overlay.addEventListener('click', e => {
+      if (e.target === overlay) closeModal();
+    });
+
+    // Close on Escape key
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeModal();
+        closeProjModal();
+      }
+    });
+
+    /* ── SCROLL-REVEAL (Intersection Observer) ──────────────── */
+    const revealEls = document.querySelectorAll('.card, .cert-card, .section-header, .about-grid');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target); // animate once
+        }
+      });
+    }, { threshold: 0.1 });
+
+    revealEls.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
